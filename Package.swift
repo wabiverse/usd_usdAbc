@@ -58,9 +58,9 @@ let package = Package(
     .package(url: "https://github.com/wabiverse/MetaAlembic.git", from: "1.0.1"),
     .package(url: "https://github.com/wabiverse/MetaHDF5.git", from: "1.0.0"),
     .package(url: "https://github.com/wabiverse/MetaImath.git", from: "1.0.1"),
-    .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.2"),
-    .package(url: "https://github.com/wabiverse/MetaTBB.git", from: "1.1.1"),
-    .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.9"),
+    .package(url: "https://github.com/wabiverse/MetaOneTBB.git", from: "2.0.3"),
+    .package(url: "https://github.com/wabiverse/MetaTBB.git", from: "1.1.2"),
+    .package(url: "https://github.com/wabiverse/MetaversePythonFramework.git", from: "3.11.10"),
   ],
   targets: [
     .target(
@@ -118,7 +118,7 @@ func usd(_ name: String) -> Package.Dependency
   if let root = ProcessInfo.processInfo.environment["SWIFTUSD_PACKAGES"] {
     return .package(path: "\(root)/\(name)")
   }
-  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.7")
+  return .package(url: "https://github.com/wabiverse/\(name).git", exact: "26.11.8")
 }
 
 enum Arch
